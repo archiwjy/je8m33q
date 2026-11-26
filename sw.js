@@ -1,7 +1,7 @@
 /* 이 폴더 파일(껍데기)만 저장해 두고, 다른 주소는 건드리지 않는다.
    저장 이름은 만들 때마다 바뀐다. */
-var SHELL = "shell-Sfxal50P";
-var FILES = ["./", "index.html", "manifest.webmanifest", "icon-32.png", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
+var SHELL = "shell-Sfxal50P-f";
+var FILES = ["./", "index.html", "manifest.webmanifest", "icon-32.png", "icon-180.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "nsq-r.woff2", "nsq-b.woff2"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(SHELL).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
